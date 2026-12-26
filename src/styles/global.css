@@ -95,9 +95,21 @@ main section[id] { scroll-margin-top: 78px; }
   padding: 130px 0 90px; overflow: hidden;
 }
 .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 70px; align-items: center; }
-.hero-glow { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .17; pointer-events: none; }
+.hero-glow {
+  position: absolute; border-radius: 50%; filter: blur(90px); opacity: .17; pointer-events: none;
+  transform: translate3d(0, 0, 0);
+  transition: transform .18s ease-out;
+  will-change: transform;
+}
 .glow-one { width: 390px; height: 390px; background: var(--primary); left: -180px; top: 20%; }
 .glow-two { width: 340px; height: 340px; background: var(--secondary); right: -150px; bottom: 5%; }
+.hero-copy-tilt {
+  perspective: 900px;
+  transform: rotateX(0deg) rotateY(0deg);
+  transform-style: preserve-3d;
+  transition: transform .18s ease-out;
+  will-change: transform;
+}
 .eyebrow { color: var(--primary); font-weight: 750; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 12px; }
 .hero-copy h1 { font-size: clamp(3.2rem, 7.5vw, 6.8rem); line-height: .95; margin: 0; letter-spacing: -.055em; }
 .hero-copy h2 { color: var(--muted); font-size: clamp(1.35rem, 3vw, 2.1rem); min-height: 2.6em; margin: 18px 0 10px; }
@@ -126,11 +138,14 @@ main section[id] { scroll-margin-top: 78px; }
 .social-links a:hover { color: var(--primary); border-color: var(--primary); transform: translateY(-3px); }
 .hero-photo { position: relative; display: grid; place-items: center; }
 .photo-ring {
-  width: min(410px, 100%); aspect-ratio: 1; padding: 9px; border-radius: 42% 58% 54% 46%;
-  background: linear-gradient(135deg, var(--primary), var(--secondary), transparent);
-  box-shadow: 0 0 80px rgba(34, 211, 238, .17); animation: morph 9s ease-in-out infinite;
+  width: min(410px, 100%);
 }
-.photo-ring img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; border-radius: inherit; }
+.photo-ring img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
 .availability {
   position: absolute; bottom: 0; left: 4%; padding: 10px 15px; border-radius: 999px;
   background: var(--surface-solid); border: 1px solid var(--border); box-shadow: var(--shadow);
