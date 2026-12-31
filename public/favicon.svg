@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rahul Kumar Logo">
+  <defs>
+    <linearGradient id="rk-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="rk-shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#rk-bg)" />
+  <rect width="512" height="512" rx="116" fill="url(#rk-shine)" />
+  <!-- Geometric bold RK monogram matching portfolio brand badge -->
+  <g fill="#07111f">
+    <!-- R -->
+    <path fill-rule="evenodd" d="M75 140h98c44 0 70 25 70 67 0 32-16 53-42 62l48 103h-60l-41-94h-21v94H75V140zm52 46v48h41c15 0 24-9 24-24s-9-24-24-24h-41z" />
+    <!-- K -->
+    <path d="M267 140h52v96l56-96h58l-65 106 69 126h-60l-43-82-15 24v58h-52V140z" />
+  </g>
+</svg>
